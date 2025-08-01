@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendário ICS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calendar-container">
+    <header>
+      <h1>Calendário de Eventos</h1>
+      <div class="controls">
+        <select id="monthSelect"></select>
+        <input type="number" id="yearInput" value="2025" />
+        <button id="generateBtn">Gerar Grade</button>
+        <button id="exportBtn">Exportar .ics</button>
+      </div>
+    </header>
+
+    <div id="calendarGrid" class="calendar-grid"></div>
+  </div>
+
+  <!-- Modal para adicionar evento -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Adicionar Evento</h2>
+      <input type="text" id="eventTitle" placeholder="Título" />
+      <input type="time" id="eventStartTime" />
+      <input type="time" id="eventEndTime" />
+      <textarea id="eventDesc" placeholder="Descrição"></textarea>
+      <input type="text" id="eventLocation" placeholder="Local" />
+      <button id="saveEventBtn">Salvar</button>
+      <button id="closeModalBtn">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
